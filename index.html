@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>파이로소프트 AI 바이브 코딩 강의 — 코딩 몰라도, 말로 시키면 됩니다</title>
+<meta name="description" content="개발을 한 번도 해본 적 없어도 괜찮습니다. 80대 어르신도 3일 만에 직접 쓰는 앱을 만들었습니다. 파이로소프트 AI 바이브 코딩 강의.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 건너뛰기 링크 (키보드 사용자용) -->
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<!-- ─────────────── 헤더 ─────────────── -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="파이로소프트 홈">
+      <img src="assets/logo.png" alt="파이로소프트 (PyroSoft AI Services)" width="690" height="177">
+    </a>
+    <a class="btn btn-primary btn-sm header-cta" href="#contact">문의하기</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ─────────────── 1. 히어로 ─────────────── -->
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+
+    <p class="eyebrow reveal">파이로소프트 대표가 직접 가르칩니다</p>
+
+    <h1 class="hero-title reveal" style="--d:1">
+      코딩을 몰라도<br>
+      만들 수 있습니다.<br>
+      <span class="mark">말로 시키면 됩니다.</span>
+    </h1>
+
+    <p class="hero-sub reveal" style="--d:2">
+      컴퓨터 앞에서 한 번도 프로그램을 만들어 본 적 없는 분들을 위한 강의입니다.<br class="br-pc">
+      어려운 기호를 외우지 않습니다. 하고 싶은 것을 한국어로 이야기하면,<br class="br-pc">
+      AI가 대신 만들어 줍니다. 여러분은 무엇을 만들지만 정하시면 됩니다.
+    </p>
+
+    <div class="hero-actions reveal" style="--d:3">
+      <a class="btn btn-primary" href="#contact">
+        강의 문의하기
+        <span class="btn-note">신청 전에 궁금한 점 먼저 물어보세요</span>
+      </a>
+      <a class="btn btn-ghost" href="#curriculum">
+        3일 강의 내용 보기
+        <span class="btn-note">무엇을 배우는지 하루씩 확인합니다</span>
+      </a>
+    </div>
+
+    <!-- 검증된 실적 2가지만 노출 -->
+    <div class="hero-proof reveal" style="--d:4">
+      <div class="proof-item">
+        <strong class="proof-num">80<span class="unit">대</span></strong>
+        <span class="proof-label">어르신이 직접 만든<br>복지관 출석 앱</span>
+      </div>
+      <div class="proof-divider" aria-hidden="true"></div>
+      <div class="proof-item">
+        <strong class="proof-num">4.9<span class="unit">/5.0</span></strong>
+        <span class="proof-label">수강생이 매긴<br>강의 만족도</span>
+      </div>
+    </div>
+
+  </div>
+  <div class="hero-glow" aria-hidden="true"></div>
+</section>
+
+<!-- ─────────────── 2. 공감 섹션 ─────────────── -->
+<section class="section section-empathy" id="empathy">
+  <div class="wrap">
+
+    <div class="section-head reveal">
+      <span class="sec-num">01</span>
+      <h2 class="section-title">
+        &ldquo;코딩은 개발자만<br>하는 거 아닌가요?&rdquo;
+      </h2>
+    </div>
+
+    <p class="section-lead reveal">
+      많은 분들이 이렇게 말씀하십니다. 그 마음, 충분히 이해합니다.<br class="br-pc">
+      그런데 그 걱정들은 대부분 <strong>이미 해결된 문제</strong>입니다.
+    </p>
+
+    <ul class="worry-list">
+      <li class="worry reveal">
+        <p class="worry-q"><span class="quote-mark" aria-hidden="true">“</span>저는 문과 출신이라 컴퓨터를 잘 몰라요.</p>
+        <p class="worry-a">
+          <span class="a-tag">괜찮습니다</span>
+          이 강의는 컴퓨터를 잘 아는 사람을 위한 강의가 아닙니다.
+          <strong>하고 싶은 일을 말로 설명할 수 있으면</strong> 그걸로 충분합니다.
+          오히려 무엇이 불편한지 잘 아는 분이 더 좋은 것을 만듭니다.
+        </p>
+      </li>
+      <li class="worry reveal">
+        <p class="worry-q"><span class="quote-mark" aria-hidden="true">“</span>나이가 있어서 배우기 힘들 것 같아요.</p>
+        <p class="worry-a">
+          <span class="a-tag">괜찮습니다</span>
+          여든이 넘은 어르신도 사흘 만에 직접 쓰는 앱을 만드셨습니다.
+          외울 것이 없기 때문입니다. <strong>글자를 읽고 쓸 수 있으면</strong> 따라오실 수 있습니다.
+        </p>
+      </li>
+      <li class="worry reveal">
+        <p class="worry-q"><span class="quote-mark" aria-hidden="true">“</span>어차피 혼자서는 못 만들 것 같은데요.</p>
+        <p class="worry-a">
+          <span class="a-tag">괜찮습니다</span>
+          혼자 하지 않습니다. 강의 내내 옆에서 같이 만듭니다.
+          <strong>3일이 끝날 때 손에 남는 건 필기 노트가 아니라, 실제로 돌아가는 내 프로그램</strong>입니다.
+        </p>
+      </li>
+    </ul>
+
+  </div>
+</section>
+
+<!-- ─────────────── 3. 80대 어르신 사례 (가장 크게) ─────────────── -->
+<section class="section section-story" id="story">
+  <div class="wrap">
+
+    <div class="section-head reveal">
+      <span class="sec-num on-dark">02</span>
+      <h2 class="section-title on-dark">가장 확실한 증거</h2>
+    </div>
+
+    <div class="story-card reveal">
+      <p class="story-kicker">실제 있었던 일</p>
+      <p class="story-headline">
+        여든이 넘은 할아버지가<br>
+        <span class="hl">복지관 출석 앱</span>을<br>
+        직접 만드셨습니다.
+      </p>
+      <div class="story-body">
+        <p>
+          개발을 배우신 적도, 회사에서 컴퓨터를 다뤄 보신 적도 없는 분이었습니다.
+          매번 종이에 이름을 적어 출석을 확인하던 것이 불편하다고 하셨습니다.
+        </p>
+        <p>
+          그래서 그 불편함을 그대로 이야기하셨습니다.
+          <em>&ldquo;오시는 분 이름을 눌러서 출석을 표시하고 싶다&rdquo;</em>고요.
+          그 말 한마디에서 시작해, <strong>실제로 복지관에서 쓰는 출석 앱</strong>이 만들어졌습니다.
+        </p>
+        <p class="story-punch">
+          기술을 아셔서가 아닙니다.<br>
+          <strong>무엇이 불편한지 알고 계셨기 때문입니다.</strong>
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ─────────────── 출강 기업 띠지 (가로로 흐르는 로고 목록) ───────────────
+     ⚠️ 아래 회사명과 로고는 모두 [예시] 입니다. 실존 기업이 아니며,
+        실제 출강 기업 목록을 받으면 그대로 교체해야 합니다. -->
+<section class="logos-band" id="clients" aria-labelledby="clientsTitle">
+  <div class="wrap">
+    <p class="logos-title reveal" id="clientsTitle">
+      이런 곳에서 강의했습니다
+      <span class="logos-flag">예시 &middot; 실제 기업 목록으로 교체 필요</span>
+    </p>
+  </div>
+
+  <div class="logos-viewport">
+    <div class="logos-track">
+      <ul class="logo-row">
+        <li class="logo-item">
+          <svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="13" fill="none" stroke="currentColor" stroke-width="3.4"/><path d="M11 17.5l4.4 4.4L23.5 13" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="logo-name">노바물산</span>
+        </li>
+        <li class="logo-item">
+          <svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><rect x="4.5" y="4.5" width="25" height="25" rx="7" fill="none" stroke="currentColor" stroke-width="3.2"/><path d="M12 21V13l5 5 5-5v8" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="logo-name">한빛전자</span>
+        </li>
+        <li class="logo-item">
+          <svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 3.5l13.5 7.8v15.4L17 30.5 3.5 26.7V11.3z" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/><circle cx="17" cy="17" r="4.6" fill="currentColor"/></svg>
+          <span class="logo-name">대성어패럴</span>
+        </li>
+        <li class="logo-item">
+          <svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><path d="M6 26V12.5L17 6l11 6.5V26" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 26v-7h8v7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="logo-name">세종파트너스</span>
+        </li>
+        <li class="logo-item">
+          <svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><circle cx="12" cy="17" r="8" fill="none" stroke="currentColor" stroke-width="3.2"/><circle cx="23" cy="17" r="8" fill="none" stroke="currentColor" stroke-width="3.2"/></svg>
+          <span class="logo-name">미래로지스</span>
+        </li>
+        <li class="logo-item">
+          <svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="13" fill="none" stroke="currentColor" stroke-width="3.4"/><path d="M11 17.5l4.4 4.4L23.5 13" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="logo-name">청우건설</span>
+        </li>
+        <li class="logo-item">
+          <svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><rect x="4.5" y="4.5" width="25" height="25" rx="7" fill="none" stroke="currentColor" stroke-width="3.2"/><path d="M12 21V13l5 5 5-5v8" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="logo-name">온누리제약</span>
+        </li>
+        <li class="logo-item">
+          <svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 3.5l13.5 7.8v15.4L17 30.5 3.5 26.7V11.3z" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/><circle cx="17" cy="17" r="4.6" fill="currentColor"/></svg>
+          <span class="logo-name">태평양기계</span>
+        </li>
+        <li class="logo-item">
+          <svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><path d="M6 26V12.5L17 6l11 6.5V26" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 26v-7h8v7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="logo-name">다온에프앤비</span>
+        </li>
+        <li class="logo-item">
+          <svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><circle cx="12" cy="17" r="8" fill="none" stroke="currentColor" stroke-width="3.2"/><circle cx="23" cy="17" r="8" fill="none" stroke="currentColor" stroke-width="3.2"/></svg>
+          <span class="logo-name">하늘교육</span>
+        </li>
+      </ul>
+      <ul class="logo-row" aria-hidden="true">
+        <li class="logo-item">
+          <svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="13" fill="none" stroke="currentColor" stroke-width="3.4"/><path d="M11 17.5l4.4 4.4L23.5 13" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="logo-name">노바물산</span>
+        </li>
+        <li class="logo-item">
+          <svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><rect x="4.5" y="4.5" width="25" height="25" rx="7" fill="none" stroke="currentColor" stroke-width="3.2"/><path d="M12 21V13l5 5 5-5v8" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="logo-name">한빛전자</span>
+        </li>
+        <li class="logo-item">
+          <svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 3.5l13.5 7.8v15.4L17 30.5 3.5 26.7V11.3z" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/><circle cx="17" cy="17" r="4.6" fill="currentColor"/></svg>
+          <span class="logo-name">대성어패럴</span>
+        </li>
+        <li class="logo-item">
+          <svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><path d="M6 26V12.5L17 6l11 6.5V26" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 26v-7h8v7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="logo-name">세종파트너스</span>
+        </li>
+        <li class="logo-item">
+          <svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><circle cx="12" cy="17" r="8" fill="none" stroke="currentColor" stroke-width="3.2"/><circle cx="23" cy="17" r="8" fill="none" stroke="currentColor" stroke-width="3.2"/></svg>
+          <span class="logo-name">미래로지스</span>
+        </li>
+        <li class="logo-item">
+          <svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="13" fill="none" stroke="currentColor" stroke-width="3.4"/><path d="M11 17.5l4.4 4.4L23.5 13" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="logo-name">청우건설</span>
+        </li>
+        <li class="logo-item">
+          <svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><rect x="4.5" y="4.5" width="25" height="25" rx="7" fill="none" stroke="currentColor" stroke-width="3.2"/><path d="M12 21V13l5 5 5-5v8" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="logo-name">온누리제약</span>
+        </li>
+        <li class="logo-item">
+          <svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 3.5l13.5 7.8v15.4L17 30.5 3.5 26.7V11.3z" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/><circle cx="17" cy="17" r="4.6" fill="currentColor"/></svg>
+          <span class="logo-name">태평양기계</span>
+        </li>
+        <li class="logo-item">
+          <svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><path d="M6 26V12.5L17 6l11 6.5V26" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 26v-7h8v7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="logo-name">다온에프앤비</span>
+        </li>
+        <li class="logo-item">
+          <svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><circle cx="12" cy="17" r="8" fill="none" stroke="currentColor" stroke-width="3.2"/><circle cx="23" cy="17" r="8" fill="none" stroke="currentColor" stroke-width="3.2"/></svg>
+          <span class="logo-name">하늘교육</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────── 4. 수강생 결과물 예시 ─────────────── -->
+<section class="section section-works" id="works">
+  <div class="wrap">
+
+    <div class="section-head reveal">
+      <span class="sec-num">03</span>
+      <h2 class="section-title">이런 걸 직접 만듭니다</h2>
+    </div>
+
+    <p class="section-lead reveal">
+      말로 설명한 것이 실제 화면이 되어 나옵니다.<br class="br-pc">
+      아래는 강의를 들으신 분이 만든 <strong>중고 물건 거래 앱</strong>의 실제 화면입니다.
+    </p>
+
+    <div class="works-grid">
+
+      <figure class="work reveal">
+        <div class="phone">
+          <div class="phone-screen">
+            <img src="assets/case-detail.jpg" alt="수강생이 만든 중고 거래 앱의 상품 상세 화면. 사진, 상품명, 가격, 결제 혜택이 표시되어 있습니다." loading="lazy" width="620" height="1347">
+          </div>
+        </div>
+        <figcaption>
+          <strong>물건 보는 화면</strong>
+          사진과 가격, 설명이 한눈에 보이도록 만든 화면입니다.
+        </figcaption>
+      </figure>
+
+      <figure class="work reveal" style="--d:1">
+        <div class="phone">
+          <div class="phone-screen">
+            <img src="assets/case-form.jpg" alt="수강생이 만든 중고 거래 앱의 물건 등록 화면. 상품명, 카테고리, 설명, 가격 입력란과 등록 완료 버튼이 있습니다." loading="lazy" width="620" height="1347">
+          </div>
+        </div>
+        <figcaption>
+          <strong>물건 올리는 화면</strong>
+          팔 물건의 사진과 가격을 넣고 등록하는 화면입니다.
+        </figcaption>
+      </figure>
+
+    </div>
+
+    <p class="works-note reveal">
+      화면을 하나하나 그린 것이 아닙니다.
+      <strong>&ldquo;물건 사진하고 가격 넣는 칸을 만들어 줘&rdquo;</strong>라고 말한 결과입니다.
+    </p>
+
+  </div>
+</section>
+
+<!-- ─────────────── 5. 커리큘럼 ─────────────── -->
+<section class="section section-curriculum" id="curriculum">
+  <div class="wrap">
+
+    <div class="section-head reveal">
+      <span class="sec-num">04</span>
+      <h2 class="section-title">3일 동안 무엇을 하나요</h2>
+    </div>
+
+    <p class="section-lead reveal">
+      하루 여덟 시간씩, 사흘입니다. 앉아서 듣기만 하는 시간은 없습니다.<br class="br-pc">
+      매 시간 직접 만들어 보고, 만든 것을 눈으로 확인하며 넘어갑니다.
+    </p>
+
+    <div class="cur-summary reveal">
+      <div class="cur-stat"><strong>3일</strong><span>금 · 토 · 일</span></div>
+      <div class="cur-stat"><strong>총 24시간</strong><span>하루 9시~18시</span></div>
+      <div class="cur-stat"><strong>12개 주제</strong><span>주제마다 2시간</span></div>
+    </div>
+
+    <ol class="days">
+
+      <!-- DAY 1 -->
+      <li class="day reveal">
+        <div class="day-head">
+          <span class="day-badge">첫째 날</span>
+          <div class="day-meta">
+            <h3 class="day-title">AI에게 일 시키는 법 익히기</h3>
+            <p class="day-when">8월 28일 (금) · 오전 9시 ~ 오후 6시</p>
+          </div>
+        </div>
+        <ul class="topics">
+          <li>
+            <span class="t-no">1</span>
+            <span class="t-body">
+              <strong>말로 만드는 방식이 뭔지 알아보기</strong>
+              <em>강의 전체가 어떻게 흘러가는지 먼저 살펴봅니다.</em>
+            </span>
+            <span class="t-time">2시간</span>
+          </li>
+          <li>
+            <span class="t-no">2</span>
+            <span class="t-body">
+              <strong>AI 도구 네 가지를 직접 써 보기</strong>
+              <em>커서 · 클로드 코드 · 제미나이 · 볼트 — 이름만 다를 뿐, 쓰는 법은 비슷합니다.</em>
+            </span>
+            <span class="t-time">2시간</span>
+          </li>
+          <li>
+            <span class="t-no">3</span>
+            <span class="t-body">
+              <strong>화면 만들고, 잘못된 곳 고치기</strong>
+              <em>원하는 화면을 말로 시켜 만들고, 이상한 부분은 다시 말로 고칩니다.</em>
+            </span>
+            <span class="t-time">2시간</span>
+          </li>
+          <li>
+            <span class="t-no">4</span>
+            <span class="t-body">
+              <strong>내 컴퓨터에 작업 환경 갖추기</strong>
+              <em>만든 것을 안전하게 보관하고 이어서 작업할 수 있게 준비합니다.</em>
+            </span>
+            <span class="t-time">2시간</span>
+          </li>
+        </ul>
+      </li>
+
+      <!-- DAY 2 -->
+      <li class="day reveal">
+        <div class="day-head">
+          <span class="day-badge">둘째 날</span>
+          <div class="day-meta">
+            <h3 class="day-title">제대로 전달하는 법 배우기</h3>
+            <p class="day-when">8월 29일 (토) · 오전 9시 ~ 오후 6시</p>
+          </div>
+        </div>
+        <ul class="topics">
+          <li>
+            <span class="t-no">5</span>
+            <span class="t-body">
+              <strong>하나의 서비스가 만들어지는 순서 보기</strong>
+              <em>실제 사례를 놓고, 처음부터 끝까지 어떤 순서로 진행되는지 봅니다.</em>
+            </span>
+            <span class="t-time">2시간</span>
+          </li>
+          <li>
+            <span class="t-no">6</span>
+            <span class="t-body">
+              <strong>AI가 알아듣게 말하는 연습</strong>
+              <em>같은 요청도 어떻게 말하느냐에 따라 결과가 크게 달라집니다.</em>
+            </span>
+            <span class="t-time">2시간</span>
+          </li>
+          <li>
+            <span class="t-no">7</span>
+            <span class="t-body">
+              <strong>필요한 기능을 종이에 먼저 그려 보기</strong>
+              <em>어떤 화면이 몇 개 필요한지, 만들기 전에 정리합니다.</em>
+            </span>
+            <span class="t-time">2시간</span>
+          </li>
+          <li>
+            <span class="t-no">8</span>
+            <span class="t-body">
+              <strong>욕심을 덜어내고 만들 범위 정하기</strong>
+              <em>한 번에 다 만들지 않습니다. 먼저 만들 것 하나를 고릅니다.</em>
+            </span>
+            <span class="t-time">2시간</span>
+          </li>
+        </ul>
+      </li>
+
+      <!-- DAY 3 -->
+      <li class="day reveal">
+        <div class="day-head">
+          <span class="day-badge">셋째 날</span>
+          <div class="day-meta">
+            <h3 class="day-title">내 아이템 찾아서 발표하기</h3>
+            <p class="day-when">8월 30일 (일) · 오전 9시 ~ 오후 6시</p>
+          </div>
+        </div>
+        <ul class="topics">
+          <li>
+            <span class="t-no">9</span>
+            <span class="t-body">
+              <strong>누구의 어떤 불편을 풀지 정하기</strong>
+              <em>쓸 사람이 누구인지 구체적으로 그려 봅니다.</em>
+            </span>
+            <span class="t-time">2시간</span>
+          </li>
+          <li>
+            <span class="t-no">10</span>
+            <span class="t-body">
+              <strong>비슷한 서비스들 살펴보기</strong>
+              <em>이미 나와 있는 것들과 무엇이 다를지 찾아봅니다.</em>
+            </span>
+            <span class="t-time">2시간</span>
+          </li>
+          <li>
+            <span class="t-no">11</span>
+            <span class="t-body">
+              <strong>내 아이디어를 한 줄로 다듬기</strong>
+              <em>&ldquo;이건 이런 데 좋습니다&rdquo;라고 짧게 말할 수 있게 만듭니다.</em>
+            </span>
+            <span class="t-time">2시간</span>
+          </li>
+          <li>
+            <span class="t-no">12</span>
+            <span class="t-body">
+              <strong>완성한 것을 앞에서 발표하기</strong>
+              <em>사흘간 만든 것을 직접 보여 드리며 마무리합니다.</em>
+            </span>
+            <span class="t-time">2시간</span>
+          </li>
+        </ul>
+      </li>
+
+    </ol>
+
+    <p class="cur-note reveal">
+      ※ 위 일정은 지난 기수 기준입니다. 다음 기수 날짜와 참가비는 문의해 주시면 안내해 드립니다.
+    </p>
+
+  </div>
+</section>
+
+<!-- ─────────────── 6. 만족도 4.9 / 5.0 ─────────────── -->
+<section class="section section-rating" id="rating">
+  <div class="wrap rating-inner reveal">
+
+    <p class="rating-kicker">강의를 들으신 분들이 매긴 점수</p>
+
+    <div class="rating-score">
+      <span class="score-num">4.9</span>
+      <span class="score-of">/ 5.0</span>
+    </div>
+
+    <div class="stars" role="img" aria-label="5점 만점에 4.9점">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.05 6.6.9-4.8 4.6 1.2 6.55L12 17.5 6.1 20.6l1.2-6.55L2.5 9.45l6.6-.9z"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.05 6.6.9-4.8 4.6 1.2 6.55L12 17.5 6.1 20.6l1.2-6.55L2.5 9.45l6.6-.9z"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.05 6.6.9-4.8 4.6 1.2 6.55L12 17.5 6.1 20.6l1.2-6.55L2.5 9.45l6.6-.9z"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.05 6.6.9-4.8 4.6 1.2 6.55L12 17.5 6.1 20.6l1.2-6.55L2.5 9.45l6.6-.9z"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.05 6.6.9-4.8 4.6 1.2 6.55L12 17.5 6.1 20.6l1.2-6.55L2.5 9.45l6.6-.9z"/></svg>
+    </div>
+
+    <p class="rating-caption">
+      &ldquo;나 같은 사람도 되는구나&rdquo;<br class="br-mo">
+      — 이 한마디를 듣기 위해 강의를 준비합니다.
+    </p>
+
+  </div>
+</section>
+
+<!-- ─────────────── 7. 문의하기 ─────────────── -->
+<section class="section section-contact" id="contact">
+  <div class="wrap">
+
+    <div class="section-head reveal">
+      <span class="sec-num on-dark">05</span>
+      <h2 class="section-title on-dark">
+        망설여지면,<br>먼저 물어보세요
+      </h2>
+    </div>
+
+    <p class="section-lead on-dark reveal">
+      신청서가 아닙니다. 궁금한 점을 적어 보내시면 답을 드립니다.<br class="br-pc">
+      &ldquo;나도 할 수 있을까요?&rdquo; 이렇게만 적으셔도 괜찮습니다.
+    </p>
+
+    <form class="contact-form reveal" id="contactForm" novalidate>
+
+      <div class="field">
+        <label for="f-name">이름 <span class="req">필수</span></label>
+        <input type="text" id="f-name" name="name" autocomplete="name" placeholder="예: 김파이로" required>
+      </div>
+
+      <div class="field">
+        <label for="f-phone">연락처 <span class="req">필수</span></label>
+        <input type="tel" id="f-phone" name="phone" autocomplete="tel" inputmode="numeric" placeholder="예: 010-1234-5678" required>
+        <p class="help">답변을 받으실 전화번호를 적어 주세요.</p>
+      </div>
+
+      <div class="field field-wide">
+        <label for="f-msg">궁금한 점</label>
+        <textarea id="f-msg" name="message" rows="5" placeholder="예: 컴퓨터를 잘 못 다루는데 따라갈 수 있을까요? / 다음 강의는 언제인가요?"></textarea>
+      </div>
+
+      <div class="form-foot">
+        <button type="submit" class="btn btn-primary">
+          문의 보내기
+          <span class="btn-note">보내주시면 확인 후 연락드립니다</span>
+        </button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </div>
+
+    </form>
+
+  </div>
+</section>
+
+</main>
+
+<!-- ─────────────── 푸터 ─────────────── -->
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <img class="footer-logo" src="assets/logo.png" alt="파이로소프트 (PyroSoft AI Services)" width="690" height="177" loading="lazy">
+    <p class="footer-line">파이로소프트 · AI 바이브 코딩 강의</p>
+
+    <ul class="footer-contact">
+      <li>
+        <span class="fc-label">이메일</span>
+        <a class="fc-value" href="mailto:jiwon0410@gmail.com">jiwon0410@gmail.com</a>
+      </li>
+      <li>
+        <span class="fc-label">전화</span>
+        <!-- TODO: 공개할 전화번호를 받으면 아래 문구를 번호로 교체하세요 -->
+        <span class="fc-value fc-pending">이메일로 먼저 연락 주세요</span>
+      </li>
+    </ul>
+
+    <p class="footer-small">&copy; PyroSoft AI Services</p>
+  </div>
+</footer>
+
+<!-- 모바일 하단 고정 문의 버튼 -->
+<div class="sticky-cta" id="stickyCta">
+  <a class="btn btn-primary btn-block" href="#contact">강의 문의하기</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
